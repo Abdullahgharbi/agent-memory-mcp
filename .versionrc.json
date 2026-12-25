@@ -1,0 +1,57 @@
+{
+	"types": [
+		{
+			"type": "feat",
+			"section": "Added"
+		},
+		{
+			"type": "fix",
+			"section": "Fixed"
+		},
+		{
+			"type": "perf",
+			"section": "Changed"
+		},
+		{
+			"type": "refactor",
+			"section": "Changed"
+		},
+		{
+			"type": "revert",
+			"section": "Changed"
+		},
+		{
+			"type": "docs",
+			"hidden": true
+		},
+		{
+			"type": "chore",
+			"hidden": true
+		},
+		{
+			"type": "test",
+			"hidden": true
+		},
+		{
+			"type": "style",
+			"hidden": true
+		},
+		{
+			"type": "build",
+			"hidden": true
+		},
+		{
+			"type": "ci",
+			"hidden": true
+		}
+	],
+	"commitUrlFormat": "https://github.com/jonnyparris/agent-memory-mcp/commit/{{hash}}",
+	"compareUrlFormat": "https://github.com/jonnyparris/agent-memory-mcp/compare/{{previousTag}}...{{currentTag}}",
+	"tagPrefix": "v",
+	"skip": {
+		"changelog": true
+	},
+	"scripts": {
+		"postbump": "npx --no-install biome format --write package.json"
+	}
+}
